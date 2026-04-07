@@ -145,82 +145,231 @@ class BreathRepository(
     suspend fun exportSessionPdf(sessionId: Long): Uri = withContext(Dispatchers.IO) {
         val session = dao.getSession(sessionId) ?: error("Session not found")
         val points = dao.getSessionPoints(sessionId)
+
         val pdf = PdfDocument()
-        val pageInfo = PdfDocument.PageInfo.Builder(1080, 1440, 1).create()
+        val pageInfo = PdfDocument.PageInfo.Builder(1080, 1800, 1).create()
         val page = pdf.startPage(pageInfo)
         val canvas = page.canvas
-        val title = Paint().apply { textSize = 42f; isFakeBoldText = true }
-        val section = Paint().apply { textSize = 28f; isFakeBoldText = true }
-        val text = Paint().apply { textSize = 22f }
 
-// ===== HEADER =====
-        canvas.drawText("Breath PRO MAX Report", 60f, 80f, title)
-
-// ===== SESSION =====
-        canvas.drawText("СЕССИЯ", 60f, 150f, section)
-        canvas.drawText("ID: $sessionId", 60f, 190f, text)
-        canvas.drawText("Дата: ${fmtDate(session.startedAt)}", 60f, 220f, text)
-        canvas.drawText("Длительность: ${session.durationMs / 1000}s", 60f, 250f, text)
-
-// ===== METRICS =====
-        canvas.drawText("ПОКАЗАТЕЛИ", 60f, 320f, section)
-        canvas.drawText("Средний BPM: ${session.avgBpm}", 60f, 360f, text)
-        canvas.drawText("Envelope: ${session.avgEnvelope}", 60f, 390f, text)
-        canvas.drawText("Variability: ${session.avgVariability}", 60f, 420f, text)
-        canvas.drawText("Качество сигнала: ${session.avgSignalQuality}", 60f, 450f, text)
-
-// ===== AI =====
-        canvas.drawText("АНАЛИЗ", 60f, 520f, section)
-        canvas.drawText("Score: ${session.aiScore}", 60f, 560f, text)
-        canvas.drawText("Риск: ${session.riskText}", 60f, 590f, text)
-        canvas.drawText(session.summary, 60f, 620f, text)
-
-        var x = 60f
-        val visible = points.takeLast(120)
-
-        val maxLevel = (visible.maxOfOrNull { it.smoothed.toDouble() }?.toFloat() ?: 1f)
-            .coerceAtLeast(1f)
-        val baseY = 900f
-        val h = 300f
-
-        val graphPaint = Paint().apply {
-            strokeWidth = 3f
+        val titlePaint = Paint().apply {
+            textSize = 44f
+            isFakeBoldText = true
         }
-
+        val sectionPaint = Paint().apply {
+            textSize = 28f
+            isFakeBoldText = true
+        }
+        val textPaint = Paint().apply {
+            textSize = 22f
+        }
+        val smallPaint = Paint().apply {
+            textSize = 18f
+        }
         val gridPaint = Paint().apply {
             strokeWidth = 1f
             alpha = 80
         }
-
-// сетка
-        for (i in 0..5) {
-            val y = baseY - (i * h / 5)
-            canvas.drawLine(60f, y, 960f, y, gridPaint)
+        val dividerPaint = Paint().apply {
+            strokeWidth = 2f
+            alpha = 120
         }
 
-// график
+        fun qualityText(v: Float): String = when {
+            v >= 70f -> "высокое"
+            v >= 40f -> "среднее"
+            else -> "низкое"
+        }
+
+        fun format1(v: Float): String = String.format(Locale.US, "%.1f", v)
+        fun format2(v: Float): String = String.format(Locale.US, "%.2f", v)
+
+        val avgBpm = session.avgBpm
+        val avgEnv = session.avgEnvelope
+        val avgVar = session.avgVariability
+        val avgQuality = session.avgSignalQuality
+
+        val bpmValues = points.map { it.bpm }.filter { it > 0f }
+        val smoothValues = points.map { it.smoothed }
+
+        val minBpm = bpmValues.minOrNull() ?: 0f
+        val maxBpm = bpmValues.maxOrNull() ?: 0f
+        val minSmooth = smoothValues.minOrNull() ?: 0f
+        val maxSmooth = smoothValues.maxOrNull() ?: 0f
+
+        val durationSec = session.durationMs / 1000f
+        val pointsCount = points.size
+
+        val extendedSummary = buildString {
+            append("Автоанализ: ")
+            val notes = mutableListOf<String>()
+
+            when {
+                avgBpm > 22f -> notes += "частота дыхания повышена"
+                avgBpm in 8f..22f -> notes += "частота дыхания в допустимых пределах"
+                avgBpm > 0f -> notes += "частота дыхания снижена"
+            }
+
+            when {
+                avgVar > 1500f -> notes += "вариабельность высокая"
+                avgVar > 500f -> notes += "вариабельность умеренная"
+                else -> notes += "ритм относительно ровный"
+            }
+
+            when {
+                avgQuality < 30f -> notes += "качество сигнала низкое, измерение желательно повторить"
+                avgQuality < 60f -> notes += "качество сигнала среднее"
+                else -> notes += "качество сигнала хорошее"
+            }
+
+            append(notes.joinToString(", "))
+        }
+
+        // ===== HEADER =====
+        canvas.drawText("Sound Reader Report", 60f, 80f, titlePaint)
+        canvas.drawLine(60f, 100f, 1020f, 100f, dividerPaint)
+
+        // ===== SESSION =====
+        canvas.drawText("СЕССИЯ", 60f, 150f, sectionPaint)
+        canvas.drawText("ID: $sessionId", 60f, 190f, textPaint)
+        canvas.drawText("Дата: ${fmtDate(session.startedAt)}", 60f, 220f, textPaint)
+        canvas.drawText("Длительность: ${format1(durationSec)} с", 60f, 250f, textPaint)
+        canvas.drawText("Точек записано: $pointsCount", 60f, 280f, textPaint)
+
+        // ===== METRICS LEFT =====
+        canvas.drawText("ПОКАЗАТЕЛИ", 60f, 350f, sectionPaint)
+        canvas.drawText("Средний BPM: ${format2(avgBpm)}", 60f, 390f, textPaint)
+        canvas.drawText("Мин BPM: ${format2(minBpm)}", 60f, 420f, textPaint)
+        canvas.drawText("Макс BPM: ${format2(maxBpm)}", 60f, 450f, textPaint)
+        canvas.drawText("Envelope: ${format2(avgEnv)}", 60f, 480f, textPaint)
+
+        // ===== METRICS RIGHT =====
+        canvas.drawText("Variability: ${format2(avgVar)}", 560f, 390f, textPaint)
+        canvas.drawText("Качество сигнала: ${format2(avgQuality)}", 560f, 420f, textPaint)
+        canvas.drawText("Класс качества: ${qualityText(avgQuality)}", 560f, 450f, textPaint)
+        canvas.drawText("Диапазон smoothed: ${format2(minSmooth)} .. ${format2(maxSmooth)}", 560f, 480f, textPaint)
+
+        // ===== AI =====
+        canvas.drawText("АНАЛИЗ", 60f, 560f, sectionPaint)
+        canvas.drawText("Score: ${session.aiScore}", 60f, 600f, textPaint)
+        canvas.drawText("Риск: ${session.riskText}", 60f, 630f, textPaint)
+        canvas.drawText(session.summary, 60f, 660f, textPaint)
+        canvas.drawText(extendedSummary, 60f, 700f, smallPaint)
+
+        canvas.drawLine(60f, 730f, 1020f, 730f, dividerPaint)
+
+        val visible = points.takeLast(140).ifEmpty { points }
+
+        // =========================
+        // GRAPH 1: SMOOTHED SIGNAL
+        // =========================
+        canvas.drawText("График дыхательного сигнала (smoothed)", 60f, 780f, sectionPaint)
+
+        val g1Left = 120f
+        val g1Right = 1000f
+        val g1Top = 820f
+        val g1Bottom = 1180f
+        val g1Width = g1Right - g1Left
+        val g1Height = g1Bottom - g1Top
+
+        val smoothedMax = visible.maxOfOrNull { it.smoothed } ?: 1f
+        val smoothedMin = visible.minOfOrNull { it.smoothed } ?: -1f
+        val smoothedRange = (smoothedMax - smoothedMin).coerceAtLeast(1f)
+
+        for (i in 0..5) {
+            val y = g1Bottom - (i * g1Height / 5)
+            canvas.drawLine(g1Left, y, g1Right, y, gridPaint)
+            val value = smoothedMin + (smoothedRange * i / 5f)
+            canvas.drawText(format1(value), 20f, y, smallPaint)
+        }
+
+        for (i in 0..4) {
+            val x = g1Left + (i * g1Width / 4)
+            canvas.drawLine(x, g1Top, x, g1Bottom, gridPaint)
+            val sec = durationSec * i / 4f
+            canvas.drawText("${format1(sec)}с", x - 20f, g1Bottom + 28f, smallPaint)
+        }
+
+        val signalPaint = Paint().apply {
+            strokeWidth = 4f
+            color = when {
+                avgQuality > 70f -> 0xFF00C853.toInt()
+                avgQuality > 40f -> 0xFFFFC107.toInt()
+                else -> 0xFFD50000.toInt()
+            }
+        }
+
         for (i in 1 until visible.size) {
             val p1 = visible[i - 1]
             val p2 = visible[i]
 
-            val step = 900f / visible.size.coerceAtLeast(2)
+            val x1 = g1Left + g1Width * (i - 1) / visible.size.toFloat()
+            val x2 = g1Left + g1Width * i / visible.size.toFloat()
 
-            val x1 = 60f + step * (i - 1)
-            val x2 = 60f + step * i
+            val y1 = g1Bottom - ((p1.smoothed - smoothedMin) / smoothedRange) * g1Height
+            val y2 = g1Bottom - ((p2.smoothed - smoothedMin) / smoothedRange) * g1Height
 
-            val y1 = baseY - (p1.smoothed / maxLevel) * h
-            val y2 = baseY - (p2.smoothed / maxLevel) * h
-
-            canvas.drawLine(x1, y1, x2, y2, graphPaint)
+            canvas.drawLine(x1, y1, x2, y2, signalPaint)
         }
 
-        canvas.drawText("График дыхания", 60f, 850f, text)
-        canvas.drawText("Smoothed signal preview", 60f, 620f, text)
+        canvas.drawRect(g1Left, g1Top, g1Right, g1Bottom, dividerPaint)
+
+        // =========================
+        // GRAPH 2: BPM
+        // =========================
+        canvas.drawText("График частоты дыхания (BPM)", 60f, 1280f, sectionPaint)
+
+        val g2Left = 120f
+        val g2Right = 1000f
+        val g2Top = 1320f
+        val g2Bottom = 1680f
+        val g2Width = g2Right - g2Left
+        val g2Height = g2Bottom - g2Top
+
+        val bpmVisible = visible.map { if (it.bpm > 0f) it.bpm else avgBpm }
+        val bpmMax = bpmVisible.maxOrNull()?.coerceAtLeast(1f) ?: 1f
+        val bpmMin = bpmVisible.minOrNull() ?: 0f
+        val bpmRange = (bpmMax - bpmMin).coerceAtLeast(1f)
+
+        for (i in 0..5) {
+            val y = g2Bottom - (i * g2Height / 5)
+            canvas.drawLine(g2Left, y, g2Right, y, gridPaint)
+            val value = bpmMin + (bpmRange * i / 5f)
+            canvas.drawText(format1(value), 20f, y, smallPaint)
+        }
+
+        for (i in 0..4) {
+            val x = g2Left + (i * g2Width / 4)
+            canvas.drawLine(x, g2Top, x, g2Bottom, gridPaint)
+            val sec = durationSec * i / 4f
+            canvas.drawText("${format1(sec)}с", x - 20f, g2Bottom + 28f, smallPaint)
+        }
+
+        val bpmPaint = Paint().apply {
+            strokeWidth = 4f
+            color = 0xFF2962FF.toInt()
+        }
+
+        for (i in 1 until bpmVisible.size) {
+            val v1 = bpmVisible[i - 1]
+            val v2 = bpmVisible[i]
+
+            val x1 = g2Left + g2Width * (i - 1) / bpmVisible.size.toFloat()
+            val x2 = g2Left + g2Width * i / bpmVisible.size.toFloat()
+
+            val y1 = g2Bottom - ((v1 - bpmMin) / bpmRange) * g2Height
+            val y2 = g2Bottom - ((v2 - bpmMin) / bpmRange) * g2Height
+
+            canvas.drawLine(x1, y1, x2, y2, bpmPaint)
+        }
+
+        canvas.drawRect(g2Left, g2Top, g2Right, g2Bottom, dividerPaint)
+
         pdf.finishPage(page)
 
         val file = File(context.cacheDir, "session_${sessionId}.pdf")
         FileOutputStream(file).use { pdf.writeTo(it) }
         pdf.close()
+
         FileProvider.getUriForFile(context, "${context.packageName}.provider", file)
     }
 
@@ -246,37 +395,69 @@ class BreathRepository(
     }
 
     private fun analyze(points: List<BreathPoint>): SessionAnalysis {
-        if (points.isEmpty()) return SessionAnalysis(0f, 0f, 0f, 0f, 0, "нет данных", "Нет данных")
-        fun avg(selector: (BreathPoint) -> Float): Float = points.map(selector).average().toFloat()
+        if (points.isEmpty()) {
+            return SessionAnalysis(0f, 0f, 0f, 0f, 0, "нет данных", "Нет данных")
+        }
+
+        fun avg(selector: (BreathPoint) -> Float): Float =
+            points.map(selector).average().toFloat()
+
         val avgBpm = avg { it.bpm }
         val avgEnvelope = avg { it.envelope }
         val avgVar = avg { it.variability }
         val avgQuality = avg { it.signalQuality }
+
         var score = 100
         val notes = mutableListOf<String>()
 
-        if (avgBpm > 22f) notes += "Частое дыхание (тахипноэ)"
-        if (avgBpm < 8f) notes += "Редкое дыхание"
+        if (avgBpm > 22f) {
+            score -= 20
+            notes += "Частое дыхание (тахипноэ)"
+        } else if (avgBpm in 0.1f..7.9f) {
+            score -= 20
+            notes += "Редкое дыхание"
+        }
 
-        if (avgVar > 1500f) notes += "Высокая нестабильность дыхания"
-        else if (avgVar > 500f) notes += "Умеренная вариабельность"
+        if (avgVar > 1500f) {
+            score -= 20
+            notes += "Высокая нестабильность дыхания"
+        } else if (avgVar > 500f) {
+            score -= 10
+            notes += "Умеренная вариабельность"
+        }
 
-        if (avgQuality < 30f) notes += "Низкое качество сигнала"
-        else if (avgQuality < 60f) notes += "Среднее качество сигнала"
+        if (avgQuality < 30f) {
+            score -= 35
+            notes += "Низкое качество сигнала"
+        } else if (avgQuality < 60f) {
+            score -= 15
+            notes += "Среднее качество сигнала"
+        }
 
-        val summary = if (notes.isEmpty())
-            "Дыхание стабильное, отклонений не обнаружено"
-        else
-            "AI анализ: " + notes.joinToString(", ")
         score = score.coerceIn(0, 100)
+
         val risk = when {
             score < 40 -> "высокий"
             score < 70 -> "средний"
             else -> "низкий"
         }
-        return SessionAnalysis(avgBpm, avgEnvelope, avgVar, avgQuality, score, risk, summary)
-    }
 
+        val summary = if (notes.isEmpty()) {
+            "Дыхание стабильное, выраженных отклонений не обнаружено"
+        } else {
+            "AI анализ: " + notes.joinToString(", ")
+        }
+
+        return SessionAnalysis(
+            avgBpm,
+            avgEnvelope,
+            avgVar,
+            avgQuality,
+            score,
+            risk,
+            summary
+        )
+    }
     private fun fmtDate(ts: Long): String = SimpleDateFormat("dd.MM.yyyy HH:mm:ss", Locale.getDefault()).format(Date(ts))
     private fun String.ensureSlash() = if (endsWith('/')) this else "$this/"
 }

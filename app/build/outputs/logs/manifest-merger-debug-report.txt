@@ -1,20 +1,20 @@
 -- Merging decision tree log ---
 provider#androidx.core.content.FileProvider
-INJECTED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:24:9-32:20
+INJECTED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:24:9-32:20
 	android:grantUriPermissions
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:28:13-47
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:28:13-47
 	android:authorities
-		INJECTED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:26:13-60
+		INJECTED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:26:13-60
 	android:exported
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:27:13-37
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:27:13-37
 	android:name
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:25:13-62
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:25:13-62
 manifest
-ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:2:1-35:12
-INJECTED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:2:1-35:12
-INJECTED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:2:1-35:12
-INJECTED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:2:1-35:12
+ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:2:1-35:12
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\User\.gradle\caches\9.0.0\transforms\f87402773bbd5c5372d5bf13da516e0c\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\User\.gradle\caches\9.0.0\transforms\fe49267266701574c68c447650f240b5\transformed\constraintlayout-2.0.1\AndroidManifest.xml:2:1-11:12
 MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\User\.gradle\caches\9.0.0\transforms\35bdb65ec02d182f3d9bc707183ca226\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
@@ -101,24 +101,24 @@ MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\User\.gradle\cac
 MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\User\.gradle\caches\9.0.0\transforms\0b93a9ec5f30f13b6f96a0d36d9c1a2b\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.print:print:1.0.0] C:\Users\User\.gradle\caches\9.0.0\transforms\15ba5421cc455396b8efe0455f1795f8\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
 	package
-		INJECTED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
 	android:versionName
-		INJECTED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
 	android:versionCode
-		INJECTED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
 	xmlns:android
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:2:11-69
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:2:11-69
 uses-permission#android.permission.INTERNET
-ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:4:5-67
+ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:4:5-67
 	android:name
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:4:22-64
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:4:22-64
 uses-permission#android.permission.ACCESS_NETWORK_STATE
-ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:5:5-79
+ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:5:5-79
 	android:name
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:5:22-76
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:5:22-76
 application
-ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:7:5-33:19
-INJECTED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:7:5-33:19
+ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:7:5-33:19
+INJECTED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:7:5-33:19
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\User\.gradle\caches\9.0.0\transforms\f87402773bbd5c5372d5bf13da516e0c\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\User\.gradle\caches\9.0.0\transforms\f87402773bbd5c5372d5bf13da516e0c\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\User\.gradle\caches\9.0.0\transforms\fe49267266701574c68c447650f240b5\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
@@ -142,51 +142,51 @@ MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\User\.gr
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\User\.gradle\caches\9.0.0\transforms\ed158e7682368768997014141197b568\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\User\.gradle\caches\9.0.0\transforms\ed158e7682368768997014141197b568\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
 	android:extractNativeLibs
-		INJECTED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.13.1] C:\Users\User\.gradle\caches\9.0.0\transforms\5b8115736fd03b3d2e11542c48424ab4\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:14:9-35
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:14:9-35
 	android:label
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:11:9-36
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:11:9-36
 	android:roundIcon
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:12:9-54
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:12:9-54
 	android:icon
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:10:9-43
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:10:9-43
 	android:allowBackup
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:9:9-35
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:9:9-35
 	android:theme
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:15:9-50
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:15:9-50
 	android:usesCleartextTraffic
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:13:9-44
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:13:9-44
 	android:name
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:8:9-34
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:8:9-34
 activity#com.asbcorp.breathpromax.MainActivity
-ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:16:9-23:20
+ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:16:9-23:20
 	android:exported
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:18:13-36
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:18:13-36
 	android:name
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:17:13-41
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:17:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:19:13-22:29
+ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:19:13-22:29
 action#android.intent.action.MAIN
-ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:20:17-69
+ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:20:17-69
 	android:name
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:20:25-66
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:20:25-66
 category#android.intent.category.LAUNCHER
-ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:21:17-77
+ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:21:17-77
 	android:name
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:21:27-74
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:21:27-74
 meta-data#android.support.FILE_PROVIDER_PATHS
-ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:29:13-31:54
+ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:29:13-31:54
 	android:resource
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:31:17-51
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:31:17-51
 	android:name
-		ADDED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:30:17-67
+		ADDED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:30:17-67
 uses-sdk
-INJECTED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
-INJECTED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
-INJECTED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
+INJECTED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
+INJECTED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\User\.gradle\caches\9.0.0\transforms\f87402773bbd5c5372d5bf13da516e0c\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\User\.gradle\caches\9.0.0\transforms\f87402773bbd5c5372d5bf13da516e0c\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\User\.gradle\caches\9.0.0\transforms\fe49267266701574c68c447650f240b5\transformed\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
@@ -358,9 +358,9 @@ MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\User
 MERGED from [androidx.print:print:1.0.0] C:\Users\User\.gradle\caches\9.0.0\transforms\15ba5421cc455396b8efe0455f1795f8\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.print:print:1.0.0] C:\Users\User\.gradle\caches\9.0.0\transforms\15ba5421cc455396b8efe0455f1795f8\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
 	android:targetSdkVersion
-		INJECTED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
 	android:minSdkVersion
-		INJECTED from C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml
 activity#androidx.compose.ui.tooling.PreviewActivity
 ADDED from [androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\User\.gradle\caches\9.0.0\transforms\9f09425cbf73f2d372893980ba2bc571\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
 	android:exported

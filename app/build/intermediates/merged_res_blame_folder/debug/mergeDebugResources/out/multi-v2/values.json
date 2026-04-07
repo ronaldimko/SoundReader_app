@@ -4,25 +4,6 @@
             "outputFile": "com.asbcorp.breathpromax.app-mergeDebugResources-71:/values/values.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\User\\Desktop\\mask_app\\Breath_PRO_MAX_Android_v3\\Breath_PRO_MAX_Android_v3\\app\\src\\main\\res\\values\\themes.xml",
-                    "from": {
-                        "startLines": "2",
-                        "startColumns": "4",
-                        "startOffsets": "64",
-                        "endLines": "5",
-                        "endColumns": "12",
-                        "endOffsets": "319"
-                    },
-                    "to": {
-                        "startLines": "6370",
-                        "startColumns": "4",
-                        "startOffsets": "447713",
-                        "endLines": "6373",
-                        "endColumns": "12",
-                        "endOffsets": "447968"
-                    }
-                },
-                {
                     "source": "C:\\Users\\User\\.gradle\\caches\\9.0.0\\transforms\\1d1322340c753865fa6bc5da5fe3f686\\transformed\\coordinatorlayout-1.1.0\\res\\values\\values.xml",
                     "from": {
                         "startLines": "2,3,6,16",
@@ -281,6 +262,25 @@
                     }
                 },
                 {
+                    "source": "D:\\Git\\mask_app\\Breath_PRO_MAX_Android_v3\\Breath_PRO_MAX_Android_v3\\app\\src\\main\\res\\values\\themes.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "64",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "319"
+                    },
+                    "to": {
+                        "startLines": "6370",
+                        "startColumns": "4",
+                        "startOffsets": "447713",
+                        "endLines": "6373",
+                        "endColumns": "12",
+                        "endOffsets": "447968"
+                    }
+                },
+                {
                     "source": "C:\\Users\\User\\.gradle\\caches\\9.0.0\\transforms\\55a4103bd7e4cef15c00bb2d385e4d2f\\transformed\\activity-1.9.1\\res\\values\\values.xml",
                     "from": {
                         "startLines": "2,3",
@@ -295,23 +295,6 @@
                         "startOffsets": "118028,120053",
                         "endColumns": "41,59",
                         "endOffsets": "118065,120108"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\User\\Desktop\\mask_app\\Breath_PRO_MAX_Android_v3\\Breath_PRO_MAX_Android_v3\\app\\src\\main\\res\\values\\strings.xml",
-                    "from": {
-                        "startLines": "1",
-                        "startColumns": "4",
-                        "startOffsets": "16",
-                        "endColumns": "51",
-                        "endOffsets": "63"
-                    },
-                    "to": {
-                        "startLines": "1894",
-                        "startColumns": "4",
-                        "startOffsets": "127119",
-                        "endColumns": "51",
-                        "endOffsets": "127166"
                     }
                 },
                 {
@@ -403,6 +386,23 @@
                         "endLines": "1738,9279,11481,11484",
                         "endColumns": "52,24,24,24",
                         "endOffsets": "117429,642526,741072,741187"
+                    }
+                },
+                {
+                    "source": "D:\\Git\\mask_app\\Breath_PRO_MAX_Android_v3\\Breath_PRO_MAX_Android_v3\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endColumns": "51",
+                        "endOffsets": "63"
+                    },
+                    "to": {
+                        "startLines": "1894",
+                        "startColumns": "4",
+                        "startOffsets": "127119",
+                        "endColumns": "51",
+                        "endOffsets": "127166"
                     }
                 },
                 {

@@ -9,11 +9,11 @@
 9        android:targetSdkVersion="34" />
 10
 11    <uses-permission android:name="android.permission.INTERNET" />
-11-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:4:5-67
-11-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:4:22-64
+11-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:4:5-67
+11-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:4:22-64
 12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-12-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:5:5-79
-12-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:5:22-76
+12-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:5:5-79
+12-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:5:22-76
 13
 14    <permission
 14-->[androidx.core:core:1.13.1] C:\Users\User\.gradle\caches\9.0.0\transforms\5b8115736fd03b3d2e11542c48424ab4\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
@@ -27,60 +27,60 @@
 18-->[androidx.core:core:1.13.1] C:\Users\User\.gradle\caches\9.0.0\transforms\5b8115736fd03b3d2e11542c48424ab4\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
 19
 20    <application
-20-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:7:5-33:19
+20-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:7:5-33:19
 21        android:name="com.asbcorp.breathpromax.BreathApp"
-21-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:8:9-34
+21-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:8:9-34
 22        android:allowBackup="true"
-22-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:9:9-35
+22-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:9:9-35
 23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
 23-->[androidx.core:core:1.13.1] C:\Users\User\.gradle\caches\9.0.0\transforms\5b8115736fd03b3d2e11542c48424ab4\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
 24        android:debuggable="true"
 25        android:extractNativeLibs="false"
 26        android:icon="@mipmap/ic_launcher"
-26-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:10:9-43
+26-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:10:9-43
 27        android:label="SoundReader"
-27-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:11:9-36
+27-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:11:9-36
 28        android:roundIcon="@mipmap/ic_launcher_round"
-28-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:12:9-54
+28-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:12:9-54
 29        android:supportsRtl="true"
-29-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:14:9-35
+29-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:14:9-35
 30        android:theme="@style/Theme.BreathProMax"
-30-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:15:9-50
+30-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:15:9-50
 31        android:usesCleartextTraffic="true" >
-31-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:13:9-44
+31-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:13:9-44
 32        <activity
-32-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:16:9-23:20
+32-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:16:9-23:20
 33            android:name="com.asbcorp.breathpromax.MainActivity"
-33-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:17:13-41
+33-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:17:13-41
 34            android:exported="true" >
-34-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:18:13-36
+34-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:18:13-36
 35            <intent-filter>
-35-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:19:13-22:29
+35-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:19:13-22:29
 36                <action android:name="android.intent.action.MAIN" />
-36-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:20:17-69
-36-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:20:25-66
+36-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:20:17-69
+36-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:20:25-66
 37
 38                <category android:name="android.intent.category.LAUNCHER" />
-38-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:21:17-77
-38-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:21:27-74
+38-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:21:17-77
+38-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:21:27-74
 39            </intent-filter>
 40        </activity>
 41
 42        <provider
 43            android:name="androidx.core.content.FileProvider"
-43-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:25:13-62
+43-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:25:13-62
 44            android:authorities="com.asbcorp.breathpromax.provider"
-44-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:26:13-60
+44-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:26:13-60
 45            android:exported="false"
-45-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:27:13-37
+45-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:27:13-37
 46            android:grantUriPermissions="true" >
-46-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:28:13-47
+46-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:28:13-47
 47            <meta-data
-47-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:29:13-31:54
+47-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:29:13-31:54
 48                android:name="android.support.FILE_PROVIDER_PATHS"
-48-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:30:17-67
+48-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:30:17-67
 49                android:resource="@xml/file_paths" />
-49-->C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:31:17-51
+49-->D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\src\main\AndroidManifest.xml:31:17-51
 50        </provider>
 51
 52        <activity

@@ -29,7 +29,7 @@ com.asbcorp.breathpromax.test.app-startup-runtime-1.1.1-27 C:\Users\User\.gradle
 com.asbcorp.breathpromax.test.app-emoji2-1.3.0-28 C:\Users\User\.gradle\caches\9.0.0\transforms\f1456a073fb9627085f8ceaab3871132\transformed\emoji2-1.3.0\res
 com.asbcorp.breathpromax.test.app-activity-compose-1.9.1-29 C:\Users\User\.gradle\caches\9.0.0\transforms\f6e90d818253365390ff9f4fe1a328d7\transformed\activity-compose-1.9.1\res
 com.asbcorp.breathpromax.test.app-lifecycle-livedata-core-2.8.3-30 C:\Users\User\.gradle\caches\9.0.0\transforms\fdafd7667b38ec480d20b7b79b060494\transformed\lifecycle-livedata-core-2.8.3\res
-com.asbcorp.breathpromax.test.app-androidTest-31 C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\build\generated\res\resValues\androidTest\debug
-com.asbcorp.breathpromax.test.app-mergeDebugAndroidTestResources-32 C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
-com.asbcorp.breathpromax.test.app-mergeDebugAndroidTestResources-33 C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
-com.asbcorp.breathpromax.test.app-debugAndroidTest-34 C:\Users\User\Desktop\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
+com.asbcorp.breathpromax.test.app-androidTest-31 D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\build\generated\res\resValues\androidTest\debug
+com.asbcorp.breathpromax.test.app-mergeDebugAndroidTestResources-32 D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.asbcorp.breathpromax.test.app-mergeDebugAndroidTestResources-33 D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.asbcorp.breathpromax.test.app-debugAndroidTest-34 D:\Git\mask_app\Breath_PRO_MAX_Android_v3\Breath_PRO_MAX_Android_v3\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
